@@ -10,3 +10,5 @@
 - [Markdown руководство](https://www.markdownguide.org)
 
 17-18-10-3-6-20
+
+Я открыл HOME через блокнот
